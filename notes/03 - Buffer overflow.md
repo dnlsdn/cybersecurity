@@ -24,9 +24,9 @@ Il filo è questo:
 Collegamenti: [Cybersecurity - Indice](../README.md) · nota prima: [02 - Vulnerabilità del software - introduzione](02%20-%20Vulnerabilit%C3%A0%20del%20software%20-%20introduzione.md)
 
 > [!TIP]
-> **Simulatore interattivo**
+> **Laboratorio interattivo**
 >
-> [Simulatore del buffer overflow](interactive/03%20-%20Buffer%20overflow.html) (aprire in Firefox): tre missioni, cioè il bug, il dirottamento del ritorno con i NOP e le contromisure. In ognuna prima si prevede, poi si prova, poi si risponde come all'esame.
+> [Buffer overflow su hexbench](https://dnlsdn.github.io/cybersecurity/labs/buffer-overflow/?lang=it): 8 livelli, cioè il frame, l'overflow, lo zero finale, lo spazio, il dirottamento, i NOP e le contromisure, più un banco libero. In ognuno prima si prevede, poi si esegue passo per passo, poi si scrive come all'esame.
 
 ---
 

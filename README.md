@@ -4,11 +4,30 @@ Study notes and exercises for the Cybersecurity course (MSc Computer Engineering
 
 Notes are in Italian. CTF solutions are kept private, as the training platforms ask.
 
+## hexbench: security labs you run with your hands
+
+**[Open the labs](https://dnlsdn.github.io/cybersecurity/labs/)** (English and Italian, no install).
+
+Each lab is a small machine you step through: you predict what happens, you run the attack one step at a time, then you write down why it worked and compare with the key points. The graphics carry the explanation, and every color means the same thing in every lab: blue for data where it belongs, red for bytes out of place, yellow for the value the attack goes for, green for a protection doing its job.
+
+| Lab | What you do |
+|---|---|
+| [Buffer overflow](https://dnlsdn.github.io/cybersecurity/labs/buffer-overflow/) | watch `scanf` overrun a 16 byte buffer, hijack the return pointer, use a NOP sled, then switch on NX, ASLR and canaries (8 levels) |
+
+Attacks are faithful models that run in the browser: the attacker's blocks are named, not real machine code. Plain HTML, CSS and JavaScript, no build step. The simulation logic of each lab is a pure module with its own tests:
+
+```bash
+node --test tests/*.test.js
+```
+
+New labs are added as the course goes on, when a topic is worth simulating.
+
 ## Layout
 
 | Folder | Content |
 |---|---|
 | [`notes/`](notes) | Theory notes, one per block of slides |
+| [`labs/`](labs) | hexbench, the interactive labs (`core/` is the shared engine and theme) |
 | [`hardening/`](hardening) | Server hardening exercises: the task, a runnable solution and how to verify it |
 
 Every exercise folder holds a `README.md` and the scripts it uses, so a solution can be run straight from a clone:

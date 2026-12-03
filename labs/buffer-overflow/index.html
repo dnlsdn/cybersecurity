@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buffer overflow - hexbench</title>
+<meta name="description" content="Step through a stack buffer overflow: watch scanf fill the stack byte by byte, hijack the return pointer, then switch on NX, ASLR and canaries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../core/hexbench.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">hex<b>/</b>bench</a>
+  <span class="crumb">buffer overflow</span>
+  <span class="sp"></span>
+  <span id="copied" class="crumb"></span>
+  <button id="export" data-t="export"></button>
+  <button id="lang" data-t="langSwitch"></button>
+</header>
+<main class="lab">
+  <aside class="side">
+    <ol class="levels" id="levels"></ol>
+    <section class="brief">
+      <div class="lvl-num" id="lvlnum"></div>
+      <h1 id="goal"></h1>
+      <p id="intro"></p>
+    </section>
+    <div id="talk"></div>
+  </aside>
+  <section class="stage" id="stage">
+    <div class="timeline" id="timeline"></div>
+    <p class="caption" id="caption"></p>
+    <div class="stage-btns">
+      <button class="primary" id="next" data-t="next"></button>
+      <button id="restart" data-t="restart"></button>
+    </div>
+    <div class="bench">
+      <div>
+        <div class="code" id="code"></div>
+        <div class="term" id="term"></div>
+      </div>
+      <div>
+        <div class="controls" id="controls"></div>
+        <div class="tape-end" data-t="high"></div>
+        <div id="tape"></div>
+        <div class="tape-end" data-t="low"></div>
+        <div class="void" id="void"></div>
+      </div>
+    </div>
+    <svg class="overlay" id="overlay"></svg>
+  </section>
+</main>
+<script src="../core/hexbench.js"></script>
+<script src="model.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>

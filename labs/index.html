@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hexbench - security labs you run with your hands</title>
+<meta name="description" content="Interactive security labs: predict, run the attack step by step, then switch the defenses on.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="core/hexbench.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">hex<b>/</b>bench</a>
+  <span class="sp"></span>
+  <button id="lang" data-t="langSwitch"></button>
+</header>
+<div class="catalog">
+  <h1 data-t="catTitle"></h1>
+  <p class="lead" data-t="catLead"></p>
+  <div class="hero" id="hero" aria-hidden="true"></div>
+  <div class="legend">
+    <span><i style="background:var(--data-bg);border-color:var(--data)"></i><b data-t="lgData"></b></span>
+    <span><i style="background:var(--out-bg);border-color:var(--out)"></i><b data-t="lgOut"></b></span>
+    <span><i style="background:var(--crit-bg);border-color:var(--crit)"></i><b data-t="lgCrit"></b></span>
+    <span><i style="background:var(--guard-bg);border-color:var(--guard)"></i><b data-t="lgGuard"></b></span>
+  </div>
+  <div class="cards">
+    <a class="card" href="buffer-overflow/">
+      <div class="n">01 · memory · 8 levels</div>
+      <h2 data-t="boTitle"></h2>
+      <p data-t="boLead"></p>
+    </a>
+  </div>
+</div>
+<script src="core/hexbench.js"></script>
+<script>
+HB.strings({
+  catTitle: { en: 'Security labs you run with your hands', it: 'Laboratori di sicurezza da fare con le mani' },
+  catLead: { en: 'Each lab is a small machine you can step through. First you predict, then you run the attack one step at a time, then you write down why it worked. Attacks are faithful models that run in your browser, not working exploits.',
+             it: "Ogni laboratorio è una piccola macchina da eseguire passo per passo. Prima prevedi, poi esegui l'attacco un passo alla volta, poi scrivi perché ha funzionato. Gli attacchi sono modelli fedeli che girano nel browser, non exploit funzionanti." },
+  lgData: { en: 'data where it belongs', it: 'dati al loro posto' },
+  lgOut: { en: 'bytes out of place, the attacker\'s material', it: "byte fuori posto, materiale dell'attaccante" },
+  lgCrit: { en: 'the value the attack goes for', it: "il valore a cui punta l'attacco" },
+  lgGuard: { en: 'a protection doing its job', it: 'una protezione che funziona' },
+  boTitle: { en: 'Buffer overflow', it: 'Buffer overflow' },
+  boLead: { en: 'Watch scanf overrun a 16 byte buffer, hijack the return pointer with a NOP sled, then switch on NX, ASLR and canaries.',
+            it: 'Guarda scanf sforare un buffer da 16 byte, dirotta il return pointer con i NOP, poi accendi NX, ASLR e canaries.' },
+});
+// hero: twenty A walk into a sixteen byte buffer, on a loop
+(function () {
+  const hero = document.getElementById('hero');
+  const kinds = [...Array(16).fill('buf'), ...Array(4).fill('rp'), ...Array(4).fill('up')];
+  hero.innerHTML = kinds.map((k, i) => `<div class="cell ${k === 'rp' ? 'crit' : ''}" data-k="${k}">${k === 'rp' ? ['1c', '9a', '04', '08'][i - 16] : '·'}</div>`).join('');
+  const cells = [...hero.children];
+  let k = 0;
+  setInterval(() => {
+    if (k === 0) cells.forEach((c, i) => { c.className = 'cell ' + (c.dataset.k === 'rp' ? 'crit' : ''); c.textContent = c.dataset.k === 'rp' ? ['1c', '9a', '04', '08'][i - 16] : '·'; });
+    if (k < 20) { cells[k].className = 'cell ' + (k < 16 ? 'data' : 'out'); cells[k].textContent = 'A'; }
+    if (k === 20) { cells[20].className = 'cell zero'; cells[20].textContent = '\\0'; }
+    k = k >= 30 ? 0 : k + 1;
+  }, 160);
+})();
+document.getElementById('lang').onclick = () => HB.setLang(HB.lang === 'it' ? 'en' : 'it');
+HB.applyLang();
+</script>
+</body>
+</html>
