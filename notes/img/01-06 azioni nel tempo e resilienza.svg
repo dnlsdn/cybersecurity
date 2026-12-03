@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="250" viewBox="0 0 680 250"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}.or{fill:#ff9e6b;font-size:12px}.gr{fill:#56b487;font-size:12px}.bl{fill:#8fc6ff;font-size:12px}.ro{fill:#ff9e6b;font-size:13px;font-weight:600}.ok{fill:#56b487;font-size:13px;font-weight:600}</style><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#a6a39c" stroke-width="1.5"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#56b487" stroke-width="1.5"/></marker></defs>
+<text class="th" x="340" y="22" text-anchor="middle">Le azioni lungo il tempo, e la resilienza</text>
+<rect x="20" y="38" width="145" height="50" rx="6" fill="none" stroke="#b19cf0" stroke-width="1.5"/><text class="t" x="92" y="58" text-anchor="middle">Prevenzione</text><text class="ts" x="92" y="76" text-anchor="middle">prima dell'evento</text>
+<rect x="180" y="38" width="145" height="50" rx="6" fill="none" stroke="#b19cf0" stroke-width="1.5"/><text class="t" x="252" y="58" text-anchor="middle">Rilevazione</text><text class="ts" x="252" y="76" text-anchor="middle">è in atto adesso?</text>
+<rect x="340" y="38" width="145" height="50" rx="6" fill="none" stroke="#b19cf0" stroke-width="1.5"/><text class="t" x="412" y="58" text-anchor="middle">Contrasto</text><text class="ts" x="412" y="76" text-anchor="middle">mentre avviene</text>
+<rect x="500" y="38" width="145" height="50" rx="6" fill="none" stroke="#b19cf0" stroke-width="1.5"/><text class="t" x="572" y="58" text-anchor="middle">Recupero</text><text class="ts" x="572" y="76" text-anchor="middle">dopo: tempo e costo</text>
+<line x1="20" y1="130" x2="655" y2="130" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/><text class="ts" x="655" y="150" text-anchor="end">tempo</text>
+<rect x="280" y="118" width="180" height="24" rx="4" fill="#2a1a14" stroke="#ef7d45" stroke-width="1.5"/><text class="or" x="370" y="134" text-anchor="middle">evento avverso</text>
+<line x1="92" y1="88" x2="92" y2="126" stroke="#a6a39c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="252" y1="88" x2="300" y2="116" stroke="#a6a39c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="412" y1="88" x2="410" y2="116" stroke="#a6a39c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="572" y1="88" x2="540" y2="126" stroke="#a6a39c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="20" y="164" width="640" height="68" rx="6" fill="none" stroke="#56b487" stroke-width="1.5"/>
+<text class="ok" x="36" y="186">Resilienza: caratteristica del sistema, non un'azione</text>
+<text class="ts" x="36" y="204">continuare a funzionare in presenza di problemi (anche guasti): è un modo di assicurare la disponibilità</text>
+<text class="ts" x="36" y="222">fail-over: azione automatica per recuperare da un problema, e i meccanismi che la permettono</text>
+</svg>

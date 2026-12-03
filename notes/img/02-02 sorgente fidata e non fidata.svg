@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 0 680 330"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}.or{fill:#ff9e6b;font-size:12px}.gr{fill:#56b487;font-size:13px;font-weight:600}.ro{fill:#ff9e6b;font-size:13px;font-weight:600}.bl{fill:#8fc6ff;font-size:12px}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#a6a39c" stroke-width="1.5"/></marker></defs>
+<text class="th" x="340" y="22" text-anchor="middle">S = chi ha scritto i byte, P = il processo che li riceve</text>
+<text class="ts" x="20" y="50">caso 1: pagina web aperta nel browser</text>
+<rect x="20" y="60" width="180" height="90" rx="6" fill="none" stroke="#6f6d67" stroke-width="1.4"/><text class="t" x="30" y="80">S: autore della pagina</text><text class="bl" x="30" y="102">i suoi file, il suo computer</text><text class="ts" x="30" y="122">nella home di Daniel:</text><text class="ts" x="30" y="138">nessun diritto</text>
+<line x1="200" y1="105" x2="278" y2="105" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/><text class="ts" x="239" y="97" text-anchor="middle">pagina</text>
+<rect x="280" y="60" width="210" height="90" rx="6" fill="none" stroke="#5aa9f0" stroke-width="1.4"/><text class="t" x="290" y="80">P: browser (utente Daniel)</text><text class="bl" x="290" y="102">legge i file di Daniel</text><text class="or" x="290" y="122">scrive nella home di Daniel</text><text class="ts" x="290" y="138">(diritto che S non ha)</text>
+<text class="ro" x="580" y="100" text-anchor="middle">S non fidata</text><text class="ts" x="580" y="118" text-anchor="middle">P ha un diritto</text><text class="ts" x="580" y="134" text-anchor="middle">in più di S</text>
+<line x1="20" y1="172" x2="660" y2="172" stroke="#4a4843" stroke-width="1"/>
+<text class="ts" x="20" y="200">caso 2: script lanciato da Daniel che legge un file scritto da Daniel</text>
+<rect x="20" y="210" width="180" height="90" rx="6" fill="none" stroke="#6f6d67" stroke-width="1.4"/><text class="t" x="30" y="230">S: Daniel</text><text class="bl" x="30" y="252">tutti i diritti</text><text class="bl" x="30" y="270">dell'utente Daniel</text>
+<line x1="200" y1="255" x2="278" y2="255" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/><text class="ts" x="239" y="247" text-anchor="middle">config</text>
+<rect x="280" y="210" width="210" height="90" rx="6" fill="none" stroke="#5aa9f0" stroke-width="1.4"/><text class="t" x="290" y="230">P: script (utente Daniel)</text><text class="bl" x="290" y="252">gli stessi diritti di S,</text><text class="bl" x="290" y="270">niente di più</text>
+<text class="gr" x="580" y="250" text-anchor="middle">S fidata</text><text class="ts" x="580" y="268" text-anchor="middle">diritti di P uguali</text><text class="ts" x="580" y="284" text-anchor="middle">o minori di quelli di S</text>
+</svg>

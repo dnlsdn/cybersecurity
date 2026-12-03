@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="245" viewBox="0 0 680 245"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}.or{fill:#ff9e6b;font-size:12px}.gr{fill:#56b487;font-size:12px}.bl{fill:#8fc6ff;font-size:12px}.ro{fill:#ff9e6b;font-size:13px;font-weight:600}.ok{fill:#56b487;font-size:13px;font-weight:600}</style>
+<text class="th" x="340" y="22" text-anchor="middle">Due liste da quattro da non confondere</text>
+<rect x="20" y="40" width="310" height="186" rx="6" fill="none" stroke="#56b487" stroke-width="1.5"/>
+<text class="th" x="36" y="64">Processo di gestione (slide 3)</text><text class="ts" x="36" y="84">da cui dipende la sicurezza</text>
+<text class="t" x="36" y="114">1. pianificazione</text><text class="t" x="36" y="138">2. analisi dei rischi</text><text class="t" x="36" y="162">3. gestione dei sistemi</text><text class="t" x="36" y="186">4. formazione del personale</text>
+<text class="gr" x="36" y="212">come organizzi la sicurezza</text>
+<rect x="350" y="40" width="310" height="186" rx="6" fill="none" stroke="#b19cf0" stroke-width="1.5"/>
+<text class="th" x="366" y="64">Azioni di sicurezza (slide 21-22)</text><text class="ts" x="366" y="84">rispetto a un evento avverso</text>
+<text class="t" x="366" y="114">1. prevenzione: prima</text><text class="t" x="366" y="138">2. rilevazione: è in atto?</text><text class="t" x="366" y="162">3. contrasto: durante</text><text class="t" x="366" y="186">4. recupero: dopo</text>
+<text class="bl" x="366" y="212">quando intervieni</text>
+</svg>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="245" viewBox="0 0 680 245"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}.or{fill:#ff9e6b;font-size:12px}.gr{fill:#56b487;font-size:12px}.bl{fill:#8fc6ff;font-size:12px}.ro{fill:#ff9e6b;font-size:13px;font-weight:600}.ok{fill:#56b487;font-size:13px;font-weight:600}</style><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#a6a39c" stroke-width="1.5"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#56b487" stroke-width="1.5"/></marker></defs>
+<text class="th" x="340" y="22" text-anchor="middle">Contromisura: meno probabile, o meno grave</text>
+<rect x="20" y="45" width="170" height="50" rx="6" fill="none" stroke="#6f6d67" stroke-width="1.5"/><text class="t" x="105" y="75" text-anchor="middle">Minaccia</text>
+<rect x="255" y="45" width="170" height="50" rx="6" fill="none" stroke="#ef7d45" stroke-width="1.5"/><text class="t" x="340" y="75" text-anchor="middle">Attacco</text>
+<rect x="490" y="45" width="170" height="50" rx="6" fill="none" stroke="#ff6b6b" stroke-width="1.5"/><text class="t" x="575" y="75" text-anchor="middle">Conseguenze</text>
+<line x1="190" y1="70" x2="253" y2="70" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="425" y1="70" x2="488" y2="70" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="120" y="135" width="200" height="56" rx="6" fill="none" stroke="#56b487" stroke-width="1.5"/><text class="ok" x="220" y="158" text-anchor="middle">Leva 1</text><text class="ts" x="220" y="178" text-anchor="middle">diminuisce la probabilità</text>
+<rect x="360" y="135" width="200" height="56" rx="6" fill="none" stroke="#56b487" stroke-width="1.5"/><text class="ok" x="460" y="158" text-anchor="middle">Leva 2</text><text class="ts" x="460" y="178" text-anchor="middle">limita le conseguenze</text>
+<line x1="220" y1="135" x2="222" y2="76" stroke="#56b487" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#g)"/>
+<line x1="460" y1="135" x2="457" y2="76" stroke="#56b487" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#g)"/>
+<text class="ts" x="20" y="222">es. firewall: ferma gli attacchi semplici. Scollegare la intranet da Internet: più efficace, ma sgradito</text>
+</svg>

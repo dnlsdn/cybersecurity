@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}</style><defs><marker id="mn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6f6d67" stroke-width="1.5"/></marker><marker id="mc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e07a4a" stroke-width="1.5"/></marker><marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#3fa98c" stroke-width="1.5"/></marker><marker id="mp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8f82d9" stroke-width="1.5"/></marker></defs>
+<text class="th" x="170" y="24" text-anchor="middle">Domanda (NS vittima → server)</text>
+<text class="th" x="510" y="24" text-anchor="middle">Risposta falsa di Cindy</text>
+<rect x="30" y="40" width="270" height="36" rx="5" fill="none" stroke="#6f6d67" stroke-width="1.3"/>
+<text class="t" x="165.0" y="63.0" text-anchor="middle">IP sorg.: NS vittima</text>
+<rect x="30" y="84" width="270" height="36" rx="5" fill="none" stroke="#6f6d67" stroke-width="1.3"/>
+<text class="t" x="165.0" y="107.0" text-anchor="middle">porta sorg.: X</text>
+<rect x="30" y="128" width="270" height="36" rx="5" fill="none" stroke="#6f6d67" stroke-width="1.3"/>
+<text class="t" x="165.0" y="151.0" text-anchor="middle">IP dest.: server interrogato</text>
+<rect x="30" y="172" width="270" height="36" rx="5" fill="none" stroke="#6f6d67" stroke-width="1.3"/>
+<text class="t" x="165.0" y="195.0" text-anchor="middle">porta dest.: 53</text>
+<rect x="30" y="216" width="270" height="36" rx="5" fill="none" stroke="#6f6d67" stroke-width="1.3"/>
+<text class="t" x="165.0" y="239.0" text-anchor="middle">ID: 16 bit</text>
+<rect x="30" y="260" width="270" height="36" rx="5" fill="none" stroke="#6f6d67" stroke-width="1.3"/>
+<text class="t" x="165.0" y="283.0" text-anchor="middle">record: www.ee.berkeley.edu A</text>
+<rect x="380" y="40" width="270" height="36" rx="5" fill="#5fd0b0" fill-opacity="0.14" stroke="#3fa98c" stroke-width="1.3"/>
+<text class="t" x="515.0" y="63.0" text-anchor="middle">IP sorg.: server (spoofing)</text>
+<rect x="380" y="84" width="270" height="36" rx="5" fill="#5fd0b0" fill-opacity="0.14" stroke="#3fa98c" stroke-width="1.3"/>
+<text class="t" x="515.0" y="107.0" text-anchor="middle">porta sorg.: 53</text>
+<rect x="380" y="128" width="270" height="36" rx="5" fill="#5fd0b0" fill-opacity="0.14" stroke="#3fa98c" stroke-width="1.3"/>
+<text class="t" x="515.0" y="151.0" text-anchor="middle">IP dest.: NS vittima</text>
+<rect x="380" y="172" width="270" height="36" rx="5" fill="#ff9e6b" fill-opacity="0.14" stroke="#e07a4a" stroke-width="1.3"/>
+<text class="t" x="515.0" y="195.0" text-anchor="middle">porta dest.: X ?</text>
+<rect x="380" y="216" width="270" height="36" rx="5" fill="#ff9e6b" fill-opacity="0.14" stroke="#e07a4a" stroke-width="1.3"/>
+<text class="t" x="515.0" y="239.0" text-anchor="middle">ID: lo stesso ?</text>
+<rect x="380" y="260" width="270" height="36" rx="5" fill="#5fd0b0" fill-opacity="0.14" stroke="#3fa98c" stroke-width="1.3"/>
+<text class="t" x="515.0" y="283.0" text-anchor="middle">record: lo chiede Cindy</text>
+<path d="M300 102 L340 102 L340 190 L376 190" fill="none" stroke="#e07a4a" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#mc)"/>
+<text class="ts" x="340" y="318" text-anchor="middle">verde = facile, rosso = da indovinare; X fissa nelle implementazioni vulnerabili</text>
+<text class="ts" x="340" y="340" text-anchor="middle">contromisura: X casuale come estensione dell'ID, circa 65.000 volte più difficile</text>
+</svg>

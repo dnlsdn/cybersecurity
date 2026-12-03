@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 0 680 330"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:12px}.ts{fill:#a6a39c;font-size:11px}.bl{fill:#8fc6ff;font-size:11px}.or{fill:#ff9e6b;font-size:11px}</style>
+<text class="th" x="340" y="22" text-anchor="middle">Slide 27: la percentuale scende, i numeri assoluti raddoppiano</text>
+<text class="t" x="180" y="44" text-anchor="middle">numero di vulnerabilità</text><text class="t" x="520" y="44" text-anchor="middle">quota da mancata validazione</text>
+<g stroke="#4a4843" stroke-width="1"><line x1="44" y1="50" x2="330" y2="50"/><line x1="44" y1="150" x2="330" y2="150"/><line x1="384" y1="50" x2="660" y2="50"/><line x1="384" y1="150" x2="660" y2="150"/></g>
+<line x1="44" y1="250" x2="330" y2="250" stroke="#6f6d67" stroke-width="1.4"/><line x1="384" y1="250" x2="660" y2="250" stroke="#6f6d67" stroke-width="1.4"/>
+<text class="ts" x="40" y="54" text-anchor="end">20k</text><text class="ts" x="40" y="154" text-anchor="end">10k</text><text class="ts" x="40" y="254" text-anchor="end">0</text>
+<text class="ts" x="380" y="54" text-anchor="end">50%</text><text class="ts" x="380" y="154" text-anchor="end">25%</text><text class="ts" x="380" y="254" text-anchor="end">0</text>
+<g fill="#6f6d67"><rect x="54" y="191.7" width="20" height="58.3"/><rect x="110" y="164.7" width="20" height="85.3"/><rect x="166" y="84.9" width="20" height="165.1"/><rect x="222" y="86.3" width="20" height="163.7"/><rect x="278" y="67.2" width="20" height="182.8"/></g>
+<g fill="#5aa9f0"><rect x="76" y="224.6" width="20" height="25.4"/><rect x="132" y="221.3" width="20" height="28.7"/><rect x="188" y="207" width="20" height="43"/><rect x="244" y="205.4" width="20" height="44.6"/><rect x="300" y="198.4" width="20" height="51.6"/></g>
+<text class="bl" x="86" y="219" text-anchor="middle">2535</text><text class="bl" x="310" y="193" text-anchor="middle">5161</text><text class="ts" x="64" y="186" text-anchor="middle">5834</text><text class="ts" x="288" y="62" text-anchor="middle">18282</text>
+<g class="ts" text-anchor="middle"><text x="75" y="266">2012</text><text x="131" y="266">2015</text><text x="187" y="266">2017</text><text x="243" y="266">2019</text><text x="299" y="266">2020</text></g>
+<polyline points="400,76.2 460,115.4 520,145.8 580,141 640,137.1" fill="none" stroke="#ef7d45" stroke-width="2.2" stroke-linejoin="round"/>
+<g fill="#ef7d45"><circle cx="400" cy="76.2" r="4.5"/><circle cx="460" cy="115.4" r="4.5"/><circle cx="520" cy="145.8" r="4.5"/><circle cx="580" cy="141" r="4.5"/><circle cx="640" cy="137.1" r="4.5"/></g>
+<g class="or" text-anchor="middle"><text x="400" y="66">43,5%</text><text x="460" y="105">33,6%</text><text x="520" y="164">26,1%</text><text x="580" y="130">27,2%</text><text x="640" y="126">28,2%</text></g>
+<g class="ts" text-anchor="middle"><text x="400" y="266">2012</text><text x="460" y="266">2015</text><text x="520" y="266">2017</text><text x="580" y="266">2019</text><text x="640" y="266">2020</text></g>
+<rect x="54" y="292" width="10" height="10" fill="#6f6d67"/><text class="ts" x="70" y="301">totale record NVD</text><rect x="190" y="292" width="10" height="10" fill="#5aa9f0"/><text class="ts" x="206" y="301">da mancata validazione dell'input</text>
+<text class="ts" x="384" y="301">2021 escluso: dati parziali</text>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="395" viewBox="0 0 680 395"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}</style><defs><marker id="mcoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e07a4a" stroke-width="1.5"/></marker><marker id="mteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#3fa98c" stroke-width="1.5"/></marker><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8f82d9" stroke-width="1.5"/></marker><marker id="mgray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6f6d67" stroke-width="1.5"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e24b4a" stroke-width="1.5"/></marker></defs>
+<rect x="470" y="40" width="150" height="290" fill="#f09595" fill-opacity="0.08"/>
+<path d="M90 330 L620 330" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<path d="M90 330 L90 30" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<text class="ts" x="620" y="352" text-anchor="end">impatto</text>
+<text class="ts" x="100" y="24" text-anchor="start">frequenza</text>
+<path d="M168 90 L194 150 L246 210 L298 240 L402 270 L506 285 L600 293" fill="none" stroke="#3fa98c" stroke-width="2"/>
+<text class="ts" x="604" y="310" text-anchor="end">soglia</text>
+<path d="M470 40 L470 330" fill="none" stroke="#e24b4a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="ts" x="466" y="30" text-anchor="end">massimo impatto tollerabile</text>
+<text class="th" x="190" y="60" text-anchor="start">mitigare frequenza</text>
+<text class="th" x="110" y="318" text-anchor="start">accettare</text>
+<text class="th" x="270" y="200" text-anchor="start">mitigare impatto</text>
+<text class="th" x="545" y="80" text-anchor="middle">evitare</text>
+<text class="th" x="545" y="200" text-anchor="middle">trasferire</text>
+<circle cx="230" cy="90" r="6" fill="#e07a4a"/>
+<text class="ts" x="242" y="94" text-anchor="start">phishing</text>
+<circle cx="150" cy="270" r="6" fill="#e07a4a"/>
+<text class="ts" x="162" y="274" text-anchor="start">mouse rotto</text>
+<circle cx="595" cy="318" r="6" fill="#e07a4a"/>
+<text class="ts" x="583" y="322" text-anchor="end">terremoto</text>
+<text class="ts" x="340" y="380" text-anchor="middle">sotto la curva: accettabile; oltre la linea rossa: mai, anche se rarissimo</text>
+</svg>

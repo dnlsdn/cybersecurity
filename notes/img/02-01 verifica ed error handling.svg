@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="270" viewBox="0 0 680 270"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}.or{fill:#ff9e6b;font-size:12px}.gr{fill:#56b487;font-size:12px}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#a6a39c" stroke-width="1.5"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#ef7d45" stroke-width="1.5"/></marker></defs>
+<text class="th" x="340" y="22" text-anchor="middle">Slide 8: dove sta la vulnerabilità</text>
+<text class="t" x="20" y="125">input</text>
+<line x1="62" y1="120" x2="118" y2="120" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="120" y="98" width="120" height="44" rx="6" fill="none" stroke="#5aa9f0" stroke-width="1.6"/><text class="t" x="180" y="118" text-anchor="middle">verifica</text><text class="ts" x="180" y="134" text-anchor="middle">precondizioni?</text>
+<line x1="240" y1="120" x2="328" y2="120" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/><text class="gr" x="284" y="112" text-anchor="middle">ok</text>
+<rect x="330" y="98" width="130" height="44" rx="6" fill="none" stroke="#5aa9f0" stroke-width="1.6"/><text class="t" x="395" y="125" text-anchor="middle">elaborazione</text>
+<line x1="460" y1="120" x2="528" y2="120" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="530" y="98" width="130" height="44" rx="6" fill="none" stroke="#5aa9f0" stroke-width="1.6"/><text class="t" x="595" y="118" text-anchor="middle">output</text><text class="ts" x="595" y="134" text-anchor="middle">postcondizioni</text>
+<line x1="180" y1="142" x2="180" y2="198" stroke="#a6a39c" stroke-width="1.6" marker-end="url(#a)"/><text class="ts" x="190" y="175">malformato</text>
+<rect x="110" y="200" width="140" height="44" rx="6" fill="none" stroke="#56b487" stroke-width="1.6"/><text class="t" x="180" y="220" text-anchor="middle">error handling</text><text class="ts" x="180" y="236" text-anchor="middle">rifiuto pulito</text>
+<path d="M40 108 L40 62 L395 62 L395 96" fill="none" stroke="#ef7d45" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<text class="or" x="218" y="54" text-anchor="middle">verifica assente o bucata: l'input malformato arriva all'elaborazione</text>
+<text class="or" x="395" y="170" text-anchor="middle">comportamento imprevedibile</text><text class="or" x="395" y="186" text-anchor="middle">= vulnerabilità</text>
+<text class="ts" x="595" y="170" text-anchor="middle">input in regola:</text><text class="ts" x="595" y="186" text-anchor="middle">qui decide la correttezza</text>
+</svg>

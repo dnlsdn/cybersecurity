@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="475" viewBox="0 0 680 475"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}</style><defs><marker id="mcoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e07a4a" stroke-width="1.5"/></marker><marker id="mteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#3fa98c" stroke-width="1.5"/></marker><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8f82d9" stroke-width="1.5"/></marker><marker id="mgray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6f6d67" stroke-width="1.5"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e24b4a" stroke-width="1.5"/></marker></defs>
+<rect x="20" y="10" width="640" height="300" rx="14" fill="#afa9ec" fill-opacity="0.05" stroke="#8f82d9" stroke-width="1"/>
+<text class="th" x="340.0" y="34" text-anchor="middle">Piano di sicurezza: contenuto tipico</text>
+<rect x="40" y="50" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text class="th" x="185.0" y="67.0" text-anchor="middle">(Perimetro)</text>
+<text class="ts" x="185.0" y="85.0" text-anchor="middle">per cosa si pianifica</text>
+<rect x="40" y="100" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="185.0" y="117.0" text-anchor="middle">Policy</text>
+<text class="ts" x="185.0" y="135.0" text-anchor="middle">criterio ad alto livello</text>
+<rect x="40" y="150" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="185.0" y="167.0" text-anchor="middle">Stato attuale</text>
+<text class="ts" x="185.0" y="185.0" text-anchor="middle">inventario + analisi rischi</text>
+<rect x="40" y="200" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="185.0" y="217.0" text-anchor="middle">Vincoli</text>
+<text class="ts" x="185.0" y="235.0" text-anchor="middle">validi per ogni contromisura</text>
+<rect x="40" y="250" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="185.0" y="267.0" text-anchor="middle">Contromisure</text>
+<text class="ts" x="185.0" y="285.0" text-anchor="middle">quelle scelte, in dettaglio</text>
+<rect x="350" y="50" width="290" height="42" rx="6" fill="#5dcaa5" fill-opacity="0.12" stroke="#3fa98c" stroke-width="1.2"/>
+<text class="th" x="495.0" y="67.0" text-anchor="middle">Piano di rientro</text>
+<text class="ts" x="495.0" y="85.0" text-anchor="middle">da attuale a ottimale</text>
+<rect x="350" y="100" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="495.0" y="117.0" text-anchor="middle">Responsabilità</text>
+<text class="ts" x="495.0" y="135.0" text-anchor="middle">di chi applica il piano</text>
+<rect x="350" y="150" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="495.0" y="167.0" text-anchor="middle">Piano di revisione</text>
+<text class="ts" x="495.0" y="185.0" text-anchor="middle">del piano stesso</text>
+<rect x="350" y="200" width="290" height="42" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2"/>
+<text class="th" x="495.0" y="217.0" text-anchor="middle">Incidenti, BC, DR</text>
+<text class="ts" x="495.0" y="235.0" text-anchor="middle">risposta e continuità</text>
+<text class="ts" x="495" y="270" text-anchor="middle">in verde il piano in senso stretto</text>
+<text class="th" x="340" y="345" text-anchor="middle">Ciclo (O)PDCA: approccio generale, non nato per la sicurezza</text>
+<rect x="20" y="365" width="116" height="50" rx="6" fill="#b4b2a9" fill-opacity="0.12" stroke="#6f6d67" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text class="th" x="78.0" y="386.0" text-anchor="middle">Observe</text>
+<text class="ts" x="78.0" y="404.0" text-anchor="middle">facoltativa</text>
+<path d="M136 390 L150 390" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<rect x="152" y="365" width="116" height="50" rx="6" fill="#afa9ec" fill-opacity="0.12" stroke="#8f82d9" stroke-width="1.2"/>
+<text class="th" x="210.0" y="386.0" text-anchor="middle">Plan</text>
+<text class="ts" x="210.0" y="404.0" text-anchor="middle">obiettivi, strategie</text>
+<path d="M268 390 L282 390" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<rect x="284" y="365" width="116" height="50" rx="6" fill="#afa9ec" fill-opacity="0.12" stroke="#8f82d9" stroke-width="1.2"/>
+<text class="th" x="342.0" y="386.0" text-anchor="middle">Do</text>
+<text class="ts" x="342.0" y="404.0" text-anchor="middle">piccola scala</text>
+<path d="M400 390 L414 390" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<rect x="416" y="365" width="116" height="50" rx="6" fill="#afa9ec" fill-opacity="0.12" stroke="#8f82d9" stroke-width="1.2"/>
+<text class="th" x="474.0" y="386.0" text-anchor="middle">Check</text>
+<text class="ts" x="474.0" y="404.0" text-anchor="middle">verifica</text>
+<path d="M532 390 L546 390" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<rect x="548" y="365" width="116" height="50" rx="6" fill="#afa9ec" fill-opacity="0.12" stroke="#8f82d9" stroke-width="1.2"/>
+<text class="th" x="606.0" y="386.0" text-anchor="middle">Act</text>
+<text class="ts" x="606.0" y="404.0" text-anchor="middle">larga scala</text>
+<path d="M604 415 L604 440 L210 440 L210 419" fill="none" stroke="#6f6d67" stroke-width="1.4" marker-end="url(#mgray)"/>
+<text class="ts" x="407" y="458" text-anchor="middle">si ricomincia</text>
+</svg>
