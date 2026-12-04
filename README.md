@@ -48,6 +48,7 @@ sudo ./solution.sh
 - [03 - Buffer overflow](notes/03%20-%20Buffer%20overflow.md)
 - [04 - Vulnerabilità delle reti](notes/04%20-%20Vulnerabilit%C3%A0%20delle%20reti.md)
 - [05 - Pianificazione della sicurezza e analisi dei rischi](notes/05%20-%20Pianificazione%20della%20sicurezza%20e%20analisi%20dei%20rischi.md)
+- [06 - Principi di progetto della sicurezza](notes/06%20-%20Principi%20di%20progetto%20della%20sicurezza.md)
 
 ### Hardening exercises
 

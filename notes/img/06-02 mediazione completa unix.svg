@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="225" viewBox="0 0 680 225"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}</style><defs><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8f82d9" stroke-width="1.5"/></marker><marker id="mteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#3fa98c" stroke-width="1.5"/></marker><marker id="mcoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e07a4a" stroke-width="1.5"/></marker><marker id="mgray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6f6d67" stroke-width="1.5"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e24b4a" stroke-width="1.5"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#7aa83a" stroke-width="1.5"/></marker><marker id="mamber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#ba7517" stroke-width="1.5"/></marker></defs>
+<line x1="40" y1="120" x2="640" y2="120" stroke="#6f6d67" stroke-width="1.4"/>
+<rect x="40" y="40" width="120" height="56" rx="6" fill="#97c459" fill-opacity="0.12" stroke="#7aa83a" stroke-width="1.2"/>
+<text class="th" x="100.0" y="64.0" text-anchor="middle">9:00 open</text>
+<text class="ts" x="100.0" y="82.0" text-anchor="middle">controllo: ok</text>
+<rect x="190" y="40" width="130" height="56" rx="6" fill="#ef9f27" fill-opacity="0.12" stroke="#ba7517" stroke-width="1.2"/>
+<text class="th" x="255.0" y="64.0" text-anchor="middle">10:00 revoca</text>
+<text class="ts" x="255.0" y="82.0" text-anchor="middle">admin toglie il diritto</text>
+<rect x="350" y="40" width="130" height="56" rx="6" fill="#f09595" fill-opacity="0.12" stroke="#e24b4a" stroke-width="1.2"/>
+<text class="th" x="415.0" y="64.0" text-anchor="middle">10:30 write</text>
+<text class="ts" x="415.0" y="82.0" text-anchor="middle">nessun controllo</text>
+<rect x="510" y="40" width="130" height="56" rx="6" fill="#97c459" fill-opacity="0.12" stroke="#7aa83a" stroke-width="1.2"/>
+<text class="th" x="575.0" y="64.0" text-anchor="middle">11:00 open</text>
+<text class="ts" x="575.0" y="82.0" text-anchor="middle">controllo: negato</text>
+<circle cx="100" cy="120" r="5" fill="#7aa83a"/>
+<circle cx="255" cy="120" r="5" fill="#ba7517"/>
+<circle cx="415" cy="120" r="5" fill="#e24b4a"/>
+<circle cx="575" cy="120" r="5" fill="#7aa83a"/>
+<rect x="100" y="145" width="380" height="32" rx="6" fill="none" stroke="#e24b4a" stroke-width="1" stroke-dasharray="5 4"/>
+<text class="ts" x="290" y="166" text-anchor="middle">file già aperto: read e write passano senza controllo</text>
+<text class="ts" x="340" y="210" text-anchor="middle">mediazione completa vorrebbe il controllo anche alle 10:30</text>
+</svg>

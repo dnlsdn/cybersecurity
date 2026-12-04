@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="465" viewBox="0 0 680 465"><rect data-sync-bg="" width="100%" height="100%" rx="8" fill="#1e1e1e"/><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.th{fill:#e6e4de;font-size:14px;font-weight:600}.t{fill:#e6e4de;font-size:13px}.ts{fill:#a6a39c;font-size:12px}</style><defs><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#8f82d9" stroke-width="1.5"/></marker><marker id="mteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#3fa98c" stroke-width="1.5"/></marker><marker id="mcoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e07a4a" stroke-width="1.5"/></marker><marker id="mgray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6f6d67" stroke-width="1.5"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#e24b4a" stroke-width="1.5"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#7aa83a" stroke-width="1.5"/></marker><marker id="mamber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#ba7517" stroke-width="1.5"/></marker></defs>
+<line x1="340" y1="40" x2="545" y2="95" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="340" y1="40" x2="240" y2="400" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="340" y1="40" x2="450" y2="400" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="545" y1="95" x2="240" y2="400" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="545" y1="95" x2="450" y2="400" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="80" y1="205" x2="560" y2="320" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="600" y1="205" x2="560" y2="320" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="110" y1="320" x2="450" y2="400" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="240" y1="400" x2="450" y2="400" stroke="#7aa83a" stroke-width="1.6"/>
+<line x1="135" y1="95" x2="545" y2="95" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="135" y1="95" x2="600" y2="205" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="135" y1="95" x2="80" y2="205" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="80" y1="205" x2="340" y2="40" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="80" y1="205" x2="545" y2="95" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="80" y1="205" x2="110" y2="320" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="80" y1="205" x2="240" y2="400" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="80" y1="205" x2="450" y2="400" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="110" y1="320" x2="600" y2="205" stroke="#e24b4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="244.4" y="24" width="191.2" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="340" y="45" text-anchor="middle">Minimalità dei diritti</text>
+<rect x="479.8" y="79" width="130.39999999999998" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="545" y="100" text-anchor="middle">Default sicuri</text>
+<rect x="550.0" y="189" width="100.0" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="600" y="210" text-anchor="middle">Semplicità</text>
+<rect x="491.0" y="304" width="138.0" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="560" y="325" text-anchor="middle">Progetto aperto</text>
+<rect x="400.0" y="384" width="100.0" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="450" y="405" text-anchor="middle">Isolamento</text>
+<rect x="155.8" y="384" width="168.4" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="240" y="405" text-anchor="middle">Mediazione completa</text>
+<rect x="37.2" y="304" width="145.6" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="110" y="325" text-anchor="middle">Defence in depth</text>
+<rect x="33.800000000000004" y="189" width="92.39999999999999" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="80" y="210" text-anchor="middle">Usabilità</text>
+<rect x="77.4" y="79" width="115.19999999999999" height="32" rx="6" fill="#2b2a28" stroke="#6f6d67" stroke-width="1"/>
+<text class="t" x="135" y="100" text-anchor="middle">Eterogeneità</text>
+<line x1="150" y1="448" x2="190" y2="448" stroke="#7aa83a" stroke-width="2"/>
+<text class="ts" x="198" y="452" text-anchor="start">sinergia</text>
+<line x1="330" y1="448" x2="370" y2="448" stroke="#e24b4a" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="ts" x="378" y="452" text-anchor="start">antagonismo</text>
+</svg>
